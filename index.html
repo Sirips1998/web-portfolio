@@ -96,7 +96,6 @@ img,video{display:block}
     </div>
     <div class="portrait">
       <div class="arch"><img src="i/profile.webp" alt="เสรี โพธิ์ศรี" width="900" height="1112"></div>
-      <div class="mini"><video src="v/just-one-jaew.mp4" poster="v/just-one-jaew.webp" autoplay muted loop playsinline></video></div>
       <div class="badge"><i></i>พร้อมเริ่มงาน<b>Open to work</b></div>
     </div>
   </div>
@@ -316,7 +315,7 @@ lb.addEventListener('close',()=>{lbb.innerHTML=''});
 
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting&&!reduce)v.play().catch(()=>{});else v.pause()}),{threshold:.35});
-document.querySelectorAll('.tile video,.mini video').forEach(v=>vo.observe(v));
+document.querySelectorAll('.tile video').forEach(v=>vo.observe(v));
 const ro=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
 const tabs=[...document.querySelectorAll('#tabs a')];
