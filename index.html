@@ -1,14 +1,328 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/web-portfolio/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-v2</title>
-    <script type="module" crossorigin src="/web-portfolio/assets/index-DW6lKDS3.js"></script>
-    <link rel="stylesheet" crossorigin href="/web-portfolio/assets/index-XpfIXsa8.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seri Phosri (Asahi Kyouya) — Motion &amp; Graphic Designer</title>
+<meta name="description" content="Portfolio ของ เสรี โพธิ์ศรี (Asahi Kyouya) — Motion Graphic, Video Editor, Graphic Designer และ 3D">
+<meta property="og:title" content="Seri Phosri — Motion & Graphic Designer">
+<meta property="og:description" content="Motion Graphic · Video Editor · Graphic Designer · 3D">
+<meta property="og:image" content="i/profile.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--out:#efe3ea;--cream:#f1eeea;--cream2:#e9e4de;--ink:#181818;--mute:#6e6e6e;--line:rgba(24,24,24,.1);--vio:#8900ff;--blue:#74b7ff;--pink:#ff7d91;--lilac:#c998ff;--ease:cubic-bezier(.16,1,.3,1);
+--serif:"Cormorant Garamond","Noto Serif Thai",serif;--sans:Inter,"IBM Plex Sans Thai",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--out);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.page{max-width:1440px;margin:0 auto;background:var(--cream);overflow:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+img,video{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 15px var(--sans);text-decoration:none;cursor:pointer;transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn.dark{background:var(--ink);color:var(--cream)}
+.btn.dark:hover{background:var(--vio);border-color:var(--vio)}
+:focus-visible{outline:2px solid var(--vio);outline-offset:3px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 14px var(--sans);color:var(--mute)}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--cream) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.sc{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.logo{font:700 26px var(--serif);text-decoration:none;margin-right:auto;letter-spacing:.02em}
+.nav nav{display:flex;gap:4px}
+.nav nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-radius:999px;transition:background .3s}
+.nav nav a:hover{background:var(--cream2)}
+@media(max-width:700px){.nav nav a.o{display:none}.nav .btn{display:none}}
+</style>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top">ASAHI K.</a>
+  <nav><a href="#work">Works</a><a class="o" href="#about">About</a><a class="o" href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;padding:clamp(40px,6vw,90px) 0 clamp(56px,7vw,110px);overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.b1{width:520px;height:520px;background:rgba(201,152,255,.45);right:-120px;top:-80px}
+.b2{width:420px;height:420px;background:rgba(116,183,255,.35);right:260px;bottom:-160px;animation-delay:-6s}
+.b3{width:360px;height:360px;background:rgba(255,125,145,.28);left:-140px;top:120px;animation-delay:-11s}
+@keyframes drift{to{transform:translate(40px,-30px) scale(1.08)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(64px,10.5vw,150px);margin:18px 0 6px}
+.hero h1 em{font-style:italic;color:var(--vio)}
+.hero .th{font:700 clamp(22px,2.6vw,32px)/1.3 "Noto Serif Thai",serif;margin:0}
+.hero .lead{font-size:clamp(16px,1.5vw,18px);color:#3a3a3a;max-width:34em;margin:22px 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:18px 44px;margin-top:40px}
+.stats b{display:block;font:700 44px/1 var(--serif)}
+.stats span{font-size:14px;color:var(--mute)}
+.portrait{position:relative;justify-self:center;width:min(100%,440px)}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:4/5.1;background:var(--cream2);box-shadow:0 40px 80px -40px rgba(60,0,120,.45)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.badge{position:absolute;left:-28px;bottom:48px;background:var(--ink);color:var(--cream);padding:12px 18px;border-radius:18px;font-size:14px;line-height:1.35;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.badge b{display:block;font:700 22px var(--serif);color:#fff}
+.badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ddc84;margin-right:6px;font-style:normal}
+.mini{position:absolute;right:-26px;top:38px;width:132px;border-radius:18px;overflow:hidden;border:4px solid var(--cream);box-shadow:0 20px 40px -18px rgba(0,0,0,.45);transform:rotate(4deg)}
+.mini video{width:100%;aspect-ratio:9/16;object-fit:cover}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{width:min(86%,400px);margin-top:10px}.badge{left:-12px}.mini{right:-10px;width:108px}}
+</style>
+<section class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Motion Graphic · Video Editor · Graphic · 3D</span>
+      <h1>Seri <em>Phosri</em></h1>
+      <p class="th">เสรี โพธิ์ศรี (รุ่ง)</p>
+      <p class="lead">นักออกแบบโมชั่นและกราฟิก ทำงานครบตั้งแต่คิดคอนเซปต์ ถ่ายทำ ตัดต่อ โมชั่นกราฟิก จนถึง 3D ให้แบรนด์อาหาร สุขภาพ ประกัน และอสังหาฯ — และใช้ AI สร้างภาพและวิดีโอโฆษณาในงานจริง</p>
+      <div class="cta"><a class="btn dark" href="#work">ดูผลงาน →</a><a class="btn" href="#contact">ติดต่อ</a></div>
+      <div class="stats">
+        <div><b>5+</b><span>ปีในสายกราฟิก/วิดีโอ</span></div>
+        <div><b>30+</b><span>ชิ้นงานในเว็บนี้</span></div>
+        <div><b>5</b><span>บริษัทที่ร่วมงาน</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch"><img src="i/profile.webp" alt="เสรี โพธิ์ศรี" width="900" height="1112"></div>
+      <div class="mini"><video src="v/just-one-jaew.mp4" poster="v/just-one-jaew.webp" autoplay muted loop playsinline></video></div>
+      <div class="badge"><i></i>พร้อมเริ่มงาน<b>Open to work</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.marq{background:var(--ink);color:var(--cream);overflow:hidden;padding:20px 0}
+.marq .t{display:flex;gap:56px;width:max-content;animation:mq 38s linear infinite;font:600 italic clamp(24px,3vw,36px)/1 var(--serif)}
+.marq span{display:flex;align-items:center;gap:56px;white-space:nowrap}
+.marq span::after{content:"✦";font-style:normal;font-size:.6em;color:var(--lilac)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-label="แบรนด์ที่เคยร่วมงาน"><div class="t" id="mq"></div></div>
+
+<style>
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:16px 48px;align-items:end;padding:clamp(64px,8vw,120px) 0 28px}
+.sec-h h2{font-size:clamp(48px,7vw,96px)}
+.sec-h h2 em{font-style:italic;color:var(--vio)}
+.sec-h p{color:var(--mute);margin:0;max-width:30em}
+@media(max-width:760px){.sec-h{grid-template-columns:minmax(0,1fr)}}
+.tabs{position:sticky;top:72px;z-index:20;background:color-mix(in srgb,var(--cream) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:500;font-size:15px;white-space:nowrap;transition:all .3s var(--ease)}
+.tabs a:hover{border-color:var(--ink)}
+.tabs a.on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.cat{padding:clamp(40px,5vw,72px) 0 0}
+.cat-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:8px}
+.cat-h h3{font-size:clamp(36px,4.6vw,58px)}
+.cat-h .n{font:600 italic 22px var(--serif);color:var(--vio)}
+.cat>p{color:var(--mute);max-width:46em;margin:0 0 28px}
+.mas{columns:4 230px;column-gap:18px}
+.mas.big{columns:3 280px}
+.it{break-inside:avoid;margin:0 0 22px}
+.tile{position:relative;display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;cursor:pointer;background:var(--cream2);box-shadow:0 1px 0 var(--line);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.tile:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(60,0,120,.45)}
+.tile video,.tile img{width:100%;height:auto;background:#1b1b1f}
+.tile .pl{position:absolute;left:12px;bottom:12px;padding:6px 12px 6px 10px;border-radius:999px;background:rgba(241,238,234,.92);font:600 12px var(--sans);display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(6px);transition:all .4s var(--ease)}
+.tile .pl::before{content:"";border-left:8px solid var(--ink);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.tile:hover .pl{opacity:1;transform:none}
+.cap{padding:12px 4px 0;line-height:1.4}
+.cap b{display:block;font-weight:600;font-size:15px}
+.cap span{font-size:14px;color:var(--mute)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:6px 0 0}
+.more a{display:flex;flex-direction:column;gap:6px;padding:22px 24px;border-radius:20px;border:1.5px dashed rgba(24,24,24,.22);text-decoration:none;transition:all .4s var(--ease)}
+.more a:hover{border-style:solid;border-color:var(--vio);background:#fff}
+.more b{font:700 24px/1.1 var(--serif)}
+.more span{font-size:14px;color:var(--mute);line-height:1.5}
+.more i{font-style:normal;font-weight:600;font-size:14px;color:var(--vio);margin-top:auto;padding-top:8px}
+@media(max-width:560px){.mas,.mas.big{columns:2;column-gap:12px}.it{margin-bottom:16px}.cap b{font-size:14px}.cap span{font-size:13px}.tile{border-radius:14px}}
+</style>
+<section id="work">
+  <div class="wrap sec-h rv">
+    <h2>Selected <em>Works</em></h2>
+    <p>รวมผลงานเด่นแยกตามประเภท วิดีโอเล่นอัตโนมัติแบบไม่มีเสียง — คลิกเพื่อดูเต็มจอพร้อมเสียง</p>
+  </div>
+  <div class="tabs"><div class="wrap" id="tabs"></div></div>
+  <div class="wrap" id="cats"></div>
+</section>
+
+<style>
+.about{padding:clamp(80px,10vw,150px) 0 clamp(40px,5vw,60px)}
+.chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.ch{position:relative;border-radius:26px;background:#fff;padding:20px 20px 24px;overflow:hidden;transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .5s var(--ease),box-shadow .5s var(--ease);box-shadow:0 1px 0 var(--line)}
+.ch:hover{box-shadow:0 40px 60px -40px color-mix(in srgb,var(--a) 80%,black)}
+.ch::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,30%),color-mix(in srgb,var(--a) 35%,transparent),transparent 60%);opacity:.9;pointer-events:none}
+.ch>*{position:relative}
+.ch .top{display:flex;justify-content:space-between;font:600 12px var(--sans);letter-spacing:.04em;color:var(--mute)}
+.ch .art{height:230px;display:grid;place-items:center;margin:8px 0 10px}
+.ch .art img{max-height:230px;width:auto;max-width:100%;filter:drop-shadow(0 18px 18px rgba(0,0,0,.18));transition:transform .6s var(--ease)}
+.ch:hover .art img{transform:translateY(-6px) scale(1.04)}
+.ch h3{font-size:30px}
+.ch p{font-size:14.5px;color:#4a4a4a;margin:8px 0 14px;line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12.5px;font-weight:500;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--a) 22%,var(--cream))}
+@media(max-width:1000px){.chars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.chars{grid-template-columns:minmax(0,1fr)}}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:18px}
+.edu>div{border-radius:26px;padding:26px;background:var(--cream2)}
+.edu h3{font-size:28px;margin-bottom:8px}
+.edu p{margin:0;color:#3a3a3a}
+.edu small{display:block;color:var(--mute);margin-top:8px;font-size:14px}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <div class="sec-h rv" style="padding-top:0"><h2>Many <em>Characters</em>,<br>one designer</h2><p>คนเดียวที่สลับบทได้ตามงาน — ตั้งแต่โมชั่นที่ต้องการจังหวะ งานกราฟิกที่ต้องละเอียด ไปจนถึงการเขียนเว็บและใช้ AI</p></div>
+  <div class="chars" id="chars"></div>
+  <div class="edu rv">
+    <div><h3>Education</h3><p>ปริญญาตรี สาขามัลติมีเดีย คณะเทคโนโลยีสื่อสารมวลชน มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี (RMUTT)</p><small>สำเร็จการศึกษาปี 2563</small></div>
+    <div><h3>Kyouya Studio</h3><p>รับงานกราฟิกและโมชั่นนอกเวลา และเป็น Contributor ขาย 3D texture และ motion asset บน Adobe Stock และ MotionElements</p></div>
+  </div>
+</div></section>
+
+<style>
+.exp{padding:clamp(40px,5vw,60px) 0 clamp(80px,9vw,130px)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.job time{font-size:15px;font-weight:600;color:var(--mute);padding-top:6px}
+.job.now time{color:var(--vio)}
+.job h3{font-size:clamp(28px,3vw,36px)}
+.job .co{font-weight:600;margin:4px 0 10px}
+.job ul{margin:0;padding-left:20px;color:#3a3a3a}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="exp" id="experience"><div class="wrap">
+  <div class="sec-h rv" style="padding-top:0"><h2><em>Experience</em></h2><p>ประสบการณ์ทำงานด้านกราฟิกและวิดีโอ ทั้งสื่อออนไลน์ งานพิมพ์ ถ่ายทำนอกสถานที่ และไลฟ์สด</p></div>
+  <div id="jobs"></div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--cream);padding:clamp(80px,10vw,150px) 0 40px;position:relative;overflow:hidden}
+.contact .blob{opacity:.35}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(56px,10vw,140px)}
+.contact h2 em{color:var(--lilac);font-style:italic}
+.contact .sub{font-size:18px;opacity:.8;max-width:34em;margin:20px 0 40px}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.ci{border:1px solid rgba(241,238,234,.18);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.ci small{opacity:.6;font-size:14px}
+.ci b{font:700 28px/1.1 var(--serif);overflow-wrap:anywhere}
+.ci .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.ci .btn{border-color:rgba(241,238,234,.5);color:var(--cream);min-height:44px;padding:0 18px;font-size:14px}
+.ci .btn:hover{background:var(--cream);color:var(--ink)}
+.ci .btn.dark{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:80px;padding-top:24px;border-top:1px solid rgba(241,238,234,.15);font-size:14px;opacity:.6}
+</style>
+<section class="contact" id="contact">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="wrap">
+    <h2>Let’s work <em>together</em></h2>
+    <p class="sub">พร้อมคุยเรื่องตำแหน่ง Motion Designer, Video Editor หรือ Graphic Designer ติดต่อได้เลยครับ</p>
+    <div class="cl">
+      <div class="ci"><small>Email</small><b>seri.1190p@gmail.com</b><div class="row"><a class="btn dark" href="mailto:seri.1190p@gmail.com">ส่งอีเมล</a><button class="btn" data-copy="seri.1190p@gmail.com">คัดลอก</button></div></div>
+      <div class="ci"><small>Phone</small><b>062-553-2956</b><div class="row"><a class="btn dark" href="tel:0625532956">โทร</a><button class="btn" data-copy="0625532956">คัดลอก</button></div></div>
+      <div class="ci"><small>Full archive</small><b>Google Drive</b><div class="row"><a class="btn dark" href="https://drive.google.com/drive/folders/1vvw2d893vWiWeiUh32w2C8BB9JbQkQF6" target="_blank" rel="noopener">เปิดโฟลเดอร์ผลงาน ↗</a></div></div>
+    </div>
+    <div class="foot"><span>© 2026 Seri Phosri · Asahi Kyouya</span><span>ลำลูกกา ปทุมธานี</span></div>
+  </div>
+</section>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+dialog::backdrop{background:rgba(18,16,22,.92);backdrop-filter:blur(6px)}
+dialog img,dialog video{max-width:min(94vw,1100px);max-height:84vh;border-radius:14px;margin:0 auto}
+dialog p{color:#f1eeea;text-align:center;margin:14px 0 0;font:600 22px var(--serif)}
+dialog .x{position:fixed;top:16px;right:16px;width:50px;height:50px;border-radius:50%;border:0;background:var(--cream);color:var(--ink);font-size:26px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--vio);color:#fff;padding:10px 20px;border-radius:999px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:50}
+.toast.show{opacity:1}
+</style>
+</div>
+<dialog id="lb"><button class="x" aria-label="ปิด">×</button><div id="lbb"></div></dialog>
+<div class="toast" id="toast">คัดลอกแล้ว</div>
+
+<script>
+{
+const F='https://drive.google.com/drive/folders/',FI='https://drive.google.com/file/d/';
+const cats=[
+ {id:'motion',name:'Motion Ads',desc:'โมชั่นกราฟิกสำหรับโฆษณาออนไลน์และแคมเปญ — จัดจังหวะ ตัวอักษร และการเคลื่อนไหวของสินค้าใน After Effects',
+  v:[['shopee-nutrition','Payday ลดสูงสุด 80%','Merry Nutrition · Shopee',1,1],['fin-credit','ชำระผ่านบัตรเครดิต','ฟิน อินชัวรันส์',1,1],['rain-gutter','3 เหตุผล ทำไมต้องติดรางน้ำฝน','VG × CNP · Infographic motion',1,1],['shopee-lab','Payday ลดสูงสุด 70%','Merry Laboratory · Shopee',1,1],['fin-comm','จ่ายค่าคอมเร็วที่สุด','ฟิน อินชัวรันส์',1,1],['purfect-smile','Package Perfect Smile','คลินิกทันตกรรม',1,1],['lazada-nutrition','Payday ช้อปทุกวัน','Merry · Lazada',1,1],['mondpai','รีเทนเนอร์ ล็อคฟันสวย','MondPai Dental Clinic',1,1],['line-oa','ฟินแจกใหญ่ X2','ฟิน อินชัวรันส์ · LINE OA',1,1],['jimmy-sale','2.2 Super Sale','Jimmy Lao',1,1],['praodent','โรคเหงือกอักเสบ','พราวเดนท์ คลินิก · TikTok',9,16],['promo','โปรโมชั่นสุดคุ้ม Amino','D-MON',1,1],['agri-ad','สินค้าดี มีคุณภาพ','โฆษณาสินค้าเกษตร',16,9]],
+  more:[['1IBhb7B_0JTBEhzokDES14muxvp2bPv-U','เช็คก่อนโอน','แอนิเมชันคาแรกเตอร์ ให้ความรู้กันมิจฉาชีพ',0]]},
+ {id:'brand',name:'Brand & Product',desc:'วิดีโอแนะนำสินค้าและแบรนด์ ถ่าย ตัดต่อ และทำกราฟิกประกอบเอง ทั้งแนวตั้งสำหรับโซเชียลและแนวนอนสำหรับจอใหญ่',
+  v:[['just-one-jaew','แจ่วเดียวจบ (Just One Jaew)','เจ๊เล็ก · K.R.S. Spicy Foods',9,16],['acne-serum','Acne Clear Serum','Bear Burry · Product video',9,16],['amino-shake','ชง Amino Protein','D-MON · Product video',9,16],['thaifex-jlek','J-Lek at THAIFEX 2025','K.R.S. · Event promo',16,9],['pea-protein','Organic Pea Protein','D-MON · Product video',16,9],['plant-protein-cover','Plant Protein','Merry · Cover video',16,9]],
+  more:[['1UQIPx3iIDPzWEnPNHK18eHDdHgMarA1U','ชุดวิดีโอเมนูกะเพรา MGP','วิดีโอเมนูใหม่ และ Standee motion หลายตัว',0],['15kHoI83-P04qmYnjImBrkchWr848U5Ex','MindDose / G Nutrix','วิดีโอตัดต่อแบรนด์อาหารเสริม',0]]},
+ {id:'3d',name:'3D Motion',desc:'งาน 3D ใน Blender — โมเดลบรรจุภัณฑ์ จัดแสง และแอนิเมชันสินค้าสำหรับวิดีโอโปรโมต',
+  v:[['white-egg','100% White Egg Protein','D-MON · 3D product video',16,9],['asiando-3d','Asian do — Crab Curry Noodle','K.R.S. · 3D packaging animation',1,1]]},
+ {id:'broadcast',name:'Broadcast & Event',desc:'ไตเติล อินโทร ไอคอนโมชั่น และแบนเนอร์เคลื่อนไหว สำหรับงานอีเวนต์ องค์กร และอีเมล',
+  v:[['asa-architect','ASA Architect 2023','VG × TOA · Event recap',16,9],['icons','Icon & Infographic Motion','ชุดไอคอนเคลื่อนไหว',16,9],['cny-2026','Chinese New Year 2026','K.R.S. · Email banner',960,262],['xmas-2025','Merry Christmas 2025','K.R.S. · Email banner',960,262]],
+  more:[['1XgMU4tW69dZkvEJeK-QXYGuExx0fpBOO','Intro / Outro “ขยับกาย ขยายใจ”','โมชั่นไตเติลรายการ ETV สถานีโทรทัศน์เพื่อการศึกษา',0],['15BJek9T3i6DPXdhg55GYJhCWsJR9R5Gh','FIN TO THE FUTURE 2024','วิดีโองานอีเวนต์ประจำปี',1],['1MYVE9Gaica5Yigj4kYZH9WUXAs7Z5XEB','Fin Talk with Partner for Life','รายการ YouTube ตัดต่อทั้งตอน',1]]},
+ {id:'tiktok',name:'TikTok & Reels',desc:'คอนเทนต์แนวตั้ง จับจังหวะตัดต่อให้ดูจนจบ ใส่ซับ เอฟเฟกต์ และเพลงตามเทรนด์',
+  v:[['intern-tiktok','เมื่อน้องสมัครมาฝึกงาน','Office content · TikTok',9,16],['staff','เมื่อน้องเพิ่งเข้ามาทำงานใหม่','Office content · TikTok',9,16],['vg-gutter','รีวิวรางน้ำฝน VG','VG · Review',9,16],['kol-mookie','KOL รีวิวรางน้ำฝน','VG CNP · KOL',9,16]],
+  more:[['1vvw2d893vWiWeiUh32w2C8BB9JbQkQF6','วิดีโอทั้งหมด 70+ ตัว','คลิปสุขภาพ รีวิว อสังหาฯ อีเวนต์ และรายการ YouTube',0]]},
+ {id:'graphic',name:'Graphic Design',big:1,desc:'Key visual โฆษณา โปสเตอร์ แพ็กเกจจิ้ง และบูธ — คิดคอนเซปต์ จัดองค์ประกอบ ไดคัท และรีทัชเอง',
+  i:[['g-nutrix','จบปัญหาชีวิตติดห้องน้ำ','G Nutrix · Key visual'],['jlek-asean','แจ่วเดียวจบ ใส่ใจตั้งแต่ที่มา','เจ๊เล็ก · Key visual'],['jlek-duo-mural','2 คู่หูความอร่อย','เจ๊เล็ก · คอนเซปต์จิตรกรรมไทย'],['jlek-udon-poster','อุด้งแจ่วฮ้อน เมนูฟิวชั่น','เจ๊เล็ก · Poster A4'],['jlek-1212','12.12 ลดกระหน่ำ','เจ๊เล็ก · Campaign'],['jlek-giftset','Special Gift Set','เจ๊เล็ก · Seasonal'],['jlek-lottery','โปรฯ ปลอบใจคนเฉียดรางวัล','เจ๊เล็ก · Real-time content'],['asiando-lid','ฝาและปลอกถ้วย Meal Kit','Asian do · Packaging + dieline'],['ssk-booth','บูธ SSK Mom & Kids','บูธ + Roll-up + Display']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vt=([f,t,s,w,h])=>`<figure class="it rv"><button class="tile" data-v="${f}" data-t="${esc(t)}" aria-label="${esc(t)}"><video src="v/${f}.mp4" poster="v/${f}.webp" muted loop playsinline preload="none" style="aspect-ratio:${w}/${h}"></video><span class="pl">ดูพร้อมเสียง</span></button><figcaption class="cap"><b>${esc(t)}</b><span>${esc(s)}</span></figcaption></figure>`;
+const it=([f,t,s])=>`<figure class="it rv"><button class="tile" data-i="${f}" data-t="${esc(t)}" aria-label="${esc(t)}"><img src="i/${f}.webp" alt="${esc(t)}" loading="lazy"><span class="pl">ดูภาพเต็ม</span></button><figcaption class="cap"><b>${esc(t)}</b><span>${esc(s)}</span></figcaption></figure>`;
+const mo=([id,t,s,p])=>`<a href="${p?FI+id+'/view':F+id}" target="_blank" rel="noopener"><b>${esc(t)}</b><span>${esc(s)}</span><i>ดูใน Google Drive ↗</i></a>`;
+document.getElementById('tabs').innerHTML=cats.map(c=>`<a href="#${c.id}">${c.name}</a>`).join('');
+document.getElementById('cats').innerHTML=cats.map(c=>{const n=(c.v||c.i).length;return `<div class="cat" id="${c.id}"><div class="cat-h rv"><h3>${c.name}</h3><span class="n">${n} works</span></div><p class="rv">${esc(c.desc)}</p>
+ <div class="mas${c.big?' big':''}">${c.v?c.v.map(vt).join(''):c.i.map(it).join('')}</div>
+ ${c.more?`<div class="more rv">${c.more.map(mo).join('')}</div>`:''}</div>`}).join('');
+
+document.getElementById('mq').innerHTML=(s=>s+s)(['J-Lek','Asian do','Merry','D-MON','FIN Insurance','VG × TOA','SSK Mom & Kids','ETV','MondPai','MindDose'].map(b=>`<span>${b}</span>`).join(''));
+
+const chars=[
+ ['gaming','The Gamer','Motion & Video','#ff7d91','จังหวะคือทุกอย่าง — โมชั่นกราฟิก ตัดต่อ ใส่เอฟเฟกต์ ทำซับ และปรับสีวิดีโอ',['After Effects','Premiere Pro','DaVinci Resolve']],
+ ['office','The Planner','Graphic & Production','#74b7ff','คิดคอนเซปต์ key visual แพ็กเกจจิ้ง บูธ ถ่ายภาพ/วิดีโอสินค้า และเตรียมไลฟ์สด',['Photoshop','Illustrator','Lightroom','ถ่ายภาพ','โดรน']],
+ ['coder','The Coder','Web & Automation','#8900ff','เขียนเว็บและเครื่องมือเล็ก ๆ ได้เอง พร้อมทำ workflow อัตโนมัติ',['HTML / CSS','JavaScript','React','n8n']],
+ ['fantasy','The Fantasy','3D & AI Visual','#c998ff','สร้างโลกให้สินค้า — โมเดล 3D, product animation และภาพ/วิดีโอโฆษณาด้วย AI',['Blender','AI image / video','Google Flow','Gemini']]
+];
+document.getElementById('chars').innerHTML=chars.map(([f,c,s,a,p,t],i)=>`<article class="ch rv" style="--a:${a}"><div class="top"><span>${c.toUpperCase()}</span><span>0${i+1}</span></div><div class="art"><img src="c/${f}.webp" alt="${c}" loading="lazy"></div><h3>${s}</h3><p>${p}</p><div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const jobs=[
+ ['เม.ย. 2568 – ปัจจุบัน','Graphic Designer','บริษัท เค.อาร์.เอส. สไปซี่ ฟู้ดส์ จำกัด (เจ๊เล็ก, Asian do)',['ออกแบบสื่อออนไลน์และสื่อภายในองค์กร แพ็กเกจจิ้ง เสื้อทีม และบูธงาน THAIFEX','ถ่ายภาพ/วิดีโอสินค้า ทำ 3D mockup และโมชั่นกราฟิก','ใช้ AI สร้างภาพและวิดีโอโฆษณาสำหรับแคมเปญออนไลน์'],1],
+ ['ก.ย. 2567 – ม.ค. 2568','Graphic & Video Editor','บริษัท ดีมอน เฮลท์แคร์ (D-MON)',['ออกแบบสื่อออนไลน์ ถ่ายภาพ/วิดีโอ รวมถึงออกต่างจังหวัดถ่ายรีวิวลูกค้า','ตัดต่อวิดีโอ โมชั่นกราฟิก และเตรียมอุปกรณ์ไลฟ์สด']],
+ ['พ.ย. 2566 – ก.ย. 2567','Video & Graphic Editor','บริษัท ฟิน อินชัวรันส์ โบรคเกอร์ จำกัด',['ออกแบบสื่อออนไลน์ ถ่ายภาพ/วิดีโองานอีเวนต์ขององค์กร','ตัดต่อวิดีโอ รายการ YouTube โมชั่นกราฟิก และเตรียมอุปกรณ์ไลฟ์สด']],
+ ['ส.ค. 2564 – เม.ย. 2566','Graphic Design','บริษัท ณฐฉัตร จำกัด',['ออกแบบสื่อออนไลน์ ถ่ายภาพ/วิดีโอคอนเทนต์ TikTok','ตัดต่อวิดีโอ โมชั่นกราฟิก และเตรียมอุปกรณ์ไลฟ์สด']],
+ ['ส.ค. 2564 – เม.ย. 2566','Graphic Design','บริษัท ศรีรชานา เรียลเอสเตท จำกัด',['ออกแบบสื่อออนไลน์','บินโดรนถ่ายภาพ/วิดีโอที่ดินเพื่อทำสื่อ ตัดต่อวิดีโอและโมชั่นกราฟิก']]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([d,r,c,l,now])=>`<div class="job rv${now?' now':''}"><time>${d}</time><div><h3>${r}</h3><div class="co">${c}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+// tilt on character cards
+document.querySelectorAll('.ch').forEach(el=>{
+ el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.setProperty('--ry',(x-.5)*10+'deg');el.style.setProperty('--rx',(.5-y)*10+'deg');el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%')});
+ el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')});
+});
+
+const lb=document.getElementById('lb'),lbb=document.getElementById('lbb');
+document.addEventListener('click',e=>{
+ const t=e.target.closest('.tile');
+ if(t){const cap=`<p>${t.dataset.t}</p>`;lbb.innerHTML=t.dataset.v?`<video src="v/${t.dataset.v}.mp4" poster="v/${t.dataset.v}.webp" controls autoplay playsinline></video>${cap}`:`<img src="i/${t.dataset.i}.webp" alt="">${cap}`;lb.showModal();return}
+ if(e.target.closest('.x')||e.target===lb)lb.close();
+ const c=e.target.closest('[data-copy]');
+ if(c)navigator.clipboard.writeText(c.dataset.copy).then(()=>{const s=document.getElementById('toast');s.classList.add('show');setTimeout(()=>s.classList.remove('show'),1500)}).catch(()=>{});
+});
+lb.addEventListener('close',()=>{lbb.innerHTML=''});
+
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting&&!reduce)v.play().catch(()=>{});else v.pause()}),{threshold:.35});
+document.querySelectorAll('.tile video,.mini video').forEach(v=>vo.observe(v));
+const ro=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+const tabs=[...document.querySelectorAll('#tabs a')];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){tabs.forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id));const on=tabs.find(a=>a.classList.contains('on'));on&&on.parentNode.scrollTo({left:on.offsetLeft-24,behavior:'smooth'})}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('.cat').forEach(s=>so.observe(s));
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>10),{passive:true});
+}
+</script>
+</body>
 </html>
